@@ -1,0 +1,79 @@
+:root {
+  --moss: #3f5e3f;
+  --moss-dark: #2a4329;
+  --cream: #fbf8f1;
+  --ink: #2d2a24;
+  --ink-sub: #6f695e;
+  --border: #e0d9cb;
+  --serif: "Noto Serif JP", "Hiragino Mincho ProN", serif;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--cream);
+  font: 400 1rem/1.85 "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif;
+}
+a { color: var(--moss); text-underline-offset: .2em; }
+a:focus-visible { outline: 2px solid var(--moss); outline-offset: 4px; }
+.site-header { border-bottom: 1px solid var(--border); }
+.site-header > div,
+main,
+.site-footer {
+  width: min(100% - 40px, 740px);
+  margin-inline: auto;
+}
+.site-header > div,
+.site-footer { padding-block: 18px; }
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font: 600 1.375rem var(--serif);
+  text-decoration: none;
+}
+main { padding-block: clamp(32px, 7vw, 80px); }
+.breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem .625rem;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
+  font-size: .875rem;
+}
+.breadcrumb li + li::before {
+  content: "/";
+  margin-right: .625rem;
+  color: var(--ink-sub);
+}
+h1, h2, h3 {
+  font-family: var(--serif);
+  color: var(--moss-dark);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+h1 { margin: 0 0 1rem; font-size: clamp(1.75rem, 4.5vw, 2.75rem); }
+h2 { margin: 2rem 0 .75rem; font-size: clamp(1.3rem, 3vw, 1.6rem); }
+p { margin: 0 0 1rem; }
+.updated { color: var(--ink-sub); font-size: .875rem; }
+.column-list { list-style: none; padding: 0; margin-block: 2rem 0; }
+.column-list > li { border-top: 1px solid var(--border); padding: 1rem 0; }
+.column-list h2 { margin: 0 0 .35rem; }
+.column-list p { margin: 0; }
+.article-content { overflow-wrap: anywhere; }
+.article-content table { width: 100%; border-collapse: collapse; margin-block: 1rem; }
+.article-content th, .article-content td { padding: .5rem; border: 1px solid var(--border); text-align: start; }
+.article-content img { max-width: 100%; }
+.article-cta { margin-top: 3rem; border-top: 1px solid var(--border); }
+.store-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.store-button {
+  background: var(--moss);
+  color: var(--cream);
+  padding: 12px 22px;
+  border-radius: 100px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.store-button:hover { background: var(--moss-dark); }
+.site-footer { border-top: 1px solid var(--border); color: var(--ink-sub); font-size: .875rem; }
