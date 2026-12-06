@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CaudexCare（コーデックスケア） — 多肉植物・コーデックスの管理アプリ</title>
-<meta name="description" content="多肉植物・コーデックス・希少植物のための育成記録アプリ。水やりリマインダー、天気連動ケアアドバイス、250種以上の植物データを内蔵。iPhone/iPad対応・基本無料。">
+<meta name="description" content="多肉植物・コーデックス・希少植物のための育成記録アプリ。水やりリマインダー、天気連動ケアアドバイス、250種以上の植物データを内蔵。iPhone・iPad・Android対応・基本無料。">
 <meta property="og:title" content="CaudexCare — 多肉植物・コーデックスの管理アプリ">
 <meta property="og:description" content="水やりタイミング、もう忘れない。天気連動ケア・育成ガイド付き、250種以上の植物DB。">
 <meta property="og:type" content="website">
@@ -231,6 +231,17 @@
   .btn-secondary:hover { background: var(--moss); color: var(--cream); opacity: 1; }
   .hero-meta { font-size: 13px; color: var(--ink-sub); letter-spacing: 0.04em; }
   .hero-meta strong { color: var(--moss); }
+  .keep-together { white-space: nowrap; }
+  .store-row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  .cta-final .store-row .btn-secondary {
+    color: var(--cream);
+    border-color: var(--leaf-light);
+  }
 
   /* Hero stat-pill: 差別化事実 (250 種以上の植物 DB) を視覚的に浮かせる */
   .stat-pill {
@@ -1176,17 +1187,18 @@
       <h1>水やりタイミング、<br><span class="accent">もう忘れない</span>。</h1>
       <p class="lead">
         多肉植物・コーデックスのための、小さな育成記録帖。<br>
-        水やりリマインダー・天気に寄り添うケア・250種以上の植物データ。<br>
-        毎日の世話の相棒に、iPhone に1つ。
+        水やりリマインダー・天気に寄り添うケア・<span class="keep-together">250種以上</span>の植物データ。<br>
+        毎日の世話の相棒に、スマートフォンで。
       </p>
-      <p class="stat-pill"><strong>250 種以上</strong>の植物データベース</p>
+      <p class="stat-pill"><strong class="keep-together">250種以上</strong>の植物データベース</p>
       <div class="cta-row">
         <a href="https://apps.apple.com/jp/app/id6764812522" class="btn btn-primary" id="cta-appstore">
           📱 App Storeで入手
         </a>
+        <a href="https://play.google.com/store/apps/details?id=com.caudexcare.app" class="btn btn-primary">Google Playで入手</a>
         <a href="#features" class="btn btn-secondary">機能を見る</a>
       </div>
-      <p class="hero-meta"><strong>基本機能すべて無料</strong> ・ iPhone/iPad対応 ・ クレカ登録不要</p>
+      <p class="hero-meta"><strong class="keep-together">基本機能すべて無料</strong> ・ <span class="keep-together">iPhone・iPad・Android対応</span> ・ <span class="keep-together">クレカ登録不要</span></p>
     </div>
 
     <!-- Claude Design 製の植物図鑑フレーム + PD銅版画 -->
@@ -1364,8 +1376,8 @@
     <div class="feature-row">
       <div class="feature-text">
         <div class="feature-num">─ 03 ─</div>
-        <h3>250種以上の<br>植物データを内蔵</h3>
-        <p>パキポディウム、アデニウム、オペルクリカリア、亀甲竜など、22カテゴリ・250種以上の品種データを収録。最高管理温度・水やり目安も品種別。</p>
+        <h3><span class="keep-together">250種以上</span>の<br>植物データを内蔵</h3>
+        <p>パキポディウム、アデニウム、オペルクリカリア、亀甲竜など、22カテゴリ・<span class="keep-together">250種以上</span>の品種データを収録。最高管理温度・水やり目安も品種別。</p>
         <ul>
           <li>追加時にオートコンプリート候補</li>
           <li>22カテゴリでフィルタ表示</li>
@@ -1434,8 +1446,8 @@
     <p class="section-sub">使い始める前に、気になるポイント</p>
     <div class="faq">
       <details>
-        <summary>iPhone だけで使えますか？</summary>
-        <p>はい、iPhone・iPad に加えて Android 版も配信中です。Web 版は需要次第で検討中です。</p>
+        <summary>どの端末で使えますか？</summary>
+        <p>iPhone・iPadではApp Storeから、AndroidではGoogle Playからダウンロードできます。</p>
       </details>
       <details>
         <summary>無料プランだけで十分使えますか？</summary>
@@ -1443,11 +1455,11 @@
       </details>
       <details>
         <summary>機種変するとデータは消えますか？</summary>
-        <p>無料プランの場合はローカル保存なので、iCloudバックアップから復元するか、新端末で再入力が必要です。プレミアムプランならクラウド同期で自動的に新端末に引き継げます。</p>
+        <p>無料プランでは端末にデータを保存します。iPhone・iPadではiCloudバックアップからの復元が使えます。プレミアムプランでは、同じアカウントでログインしてクラウド同期を利用できます。</p>
       </details>
       <details>
         <summary>どんな植物に対応していますか？</summary>
-        <p>多肉植物・コーデックス・サボテン・塊根植物・観葉植物まで22カテゴリ、250種以上の品種データを内蔵しています。リストにない品種も自由に登録できます。</p>
+        <p>多肉植物・コーデックス・サボテン・塊根植物・観葉植物まで22カテゴリ、<span class="keep-together">250種以上</span>の品種データを内蔵しています。リストにない品種も自由に登録できます。</p>
       </details>
       <details>
         <summary>天気情報はどこから取得していますか？</summary>
@@ -1455,7 +1467,7 @@
       </details>
       <details>
         <summary>解約方法は？</summary>
-        <p>iPhoneの「設定」→「Apple ID」→「サブスクリプション」からいつでも解約できます。解約後も無料機能は引き続きお使いいただけます（クラウド同期は停止）。</p>
+        <p>iPhone・iPadでは「設定」のサブスクリプションから、AndroidではGoogle Playの定期購入から解約できます。解約後も無料機能は引き続きお使いいただけます（クラウド同期は停止）。</p>
       </details>
       <details>
         <summary>データは安全ですか？</summary>
@@ -1505,10 +1517,13 @@
   <svg class="leaf-deco l2" viewBox="0 0 64 64" style="opacity:0.15; color: var(--leaf-light)"><use href="#leaf-oval"/></svg>
   <div class="container">
     <h2>あなたの植物に、<br>毎日のリズムを。</h2>
-    <p>クレカ登録不要・基本機能ぜんぶ無料<br>3分で導入完了</p>
-    <a href="https://apps.apple.com/jp/app/id6764812522" class="btn btn-primary" id="cta-appstore-bottom">
-      📱 App Storeで入手する
-    </a>
+    <p><span class="keep-together">クレカ登録不要</span>・<span class="keep-together">基本機能ぜんぶ無料</span><br>3分で導入完了</p>
+    <div class="store-row">
+      <a href="https://apps.apple.com/jp/app/id6764812522" class="btn btn-primary" id="cta-appstore-bottom">
+        📱 App Storeで入手する
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=com.caudexcare.app" class="btn btn-secondary">Google Playで入手</a>
+    </div>
   </div>
 </section>
 
